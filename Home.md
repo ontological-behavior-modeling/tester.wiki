@@ -5,3 +5,5 @@
 
 
 Welcome to the tester wiki!
+
+![example-uml](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/ontological-behavior-modeling/tester/main/puml/seq.puml)
