@@ -10,7 +10,9 @@ Welcome to the tester wiki!
 
 
 
+
 ```mermaid
+%%{init: {'theme':'dark'}}%%
 sequenceDiagram
     participant UserInterface
     participant OBMXMI2Alloy
@@ -18,13 +20,14 @@ sequenceDiagram
     participant Alloy
     participant LocalDirectory
     UserInterface ->> OBMXMI2Alloy: new OBMXMI2Alloy(working_dir)
+    Note over UserInterface,OBMXMI2Alloy: <a href="url">www.google.com</a>
     OBMXMI2Alloy ->> ToAlloy: new ToAlloy(working_dir)
     ToAlloy ->> Alloy: new Alloy(working_dir)
-    Alloy ->> ToAlloy:reply
-    ToAlloy ->> OBMXMI2Alloy:reply
-    OBMXMI2Alloy ->> UserInterface:reply
+    Alloy -->> ToAlloy:reply
+    ToAlloy -->> OBMXMI2Alloy:reply
+    OBMXMI2Alloy -->> UserInterface:reply
 
     UserInterface ->> OBMXMI2Alloy: createAlloyFile(xmiFile, mainClass, outputFile)
     OBMXMI2Alloy ->> LocalDirectory: outputFile
-    OBMXMI2Alloy ->> UserInterface:reply
+    OBMXMI2Alloy -->> UserInterface:reply
 ```
