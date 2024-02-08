@@ -7,3 +7,24 @@
 Welcome to the tester wiki!
 
 ![example-uml](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/ontological-behavior-modeling/tester/main/puml/seq.puml)
+
+
+
+```mermaid
+sequenceDiagram
+    participant UserInterface
+    participant OBMXMI2Alloy
+    participant ToAlloy
+    participant Alloy
+    participant LocalDirectory
+    UserInterface ->> OBMXMI2Alloy: new OBMXMI2Alloy(working_dir)
+    OBMXMI2Alloy ->> ToAlloy: new ToAlloy(working_dir)
+    ToAlloy ->> Alloy: new Alloy(working_dir)
+    Alloy ->> ToAlloy:reply
+    ToAlloy ->> OBMXMI2Alloy:reply
+    OBMXMI2Alloy ->> UserInterface:reply
+
+    UserInterface ->> OBMXMI2Alloy: createAlloyFile(xmiFile, mainClass, outputFile)
+    OBMXMI2Alloy ->> LocalDirectory: outputFile
+    OBMXMI2Alloy ->> UserInterface:reply
+```
