@@ -20,7 +20,7 @@ sequenceDiagram
     participant Alloy
     participant LocalDirectory
     UserInterface ->> OBMXMI2Alloy: new OBMXMI2Alloy(working_dir)
-    Note over UserInterface,OBMXMI2Alloy: <a href="url">www.google.com</a>
+    Note over UserInterface,OBMXMI2Alloy: <a href="www.google.com">www.google.com</a>
     OBMXMI2Alloy ->> ToAlloy: new ToAlloy(working_dir)
     ToAlloy ->> Alloy: new Alloy(working_dir)
     Alloy -->> ToAlloy:reply
