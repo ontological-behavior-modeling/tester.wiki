@@ -1,0 +1,1 @@
+[loadOBMandCreateAlloy](https://github.com/ontological-behavior-modeling/tester/wiki/loadOBMandCreateAlloy)
